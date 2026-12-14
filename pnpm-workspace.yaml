@@ -3,3 +3,6 @@ packages:
 
 allowBuilds:
   '@parcel/watcher': true
+
+minimumReleaseAgeExclude:
+- prettier@3.10.3
